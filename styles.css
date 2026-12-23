@@ -237,6 +237,12 @@ body {
   display: block;
 }
 
+.recleague-icon {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
 /* main title overlay */
 .hero-title {
   position: absolute;
